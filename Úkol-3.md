@@ -2,7 +2,7 @@
 
 ### Vytvořte novou postavu do hry - `Šermíř`, který je speciálním typem `Válečníka`. 
 
-* Tato postava má novou vlastnost `Brnění`, které dokáže pohlcovat poškození (při každém útoku dokáže pohltit x % - y % přicházejícího útoku). 
+* Tato postava má novou vlastnost `Brnění`, které dokáže pohlcovat poškození (při každém útoku dokáže pohltit x % až y % přicházejícího útoku). 
 * Brnění má ale životnost, tzn. po určitém počtu útoků se zničí.
 * Útočí stejně jako Válečník
 
