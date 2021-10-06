@@ -1,0 +1,14 @@
+# Úkol 3 - procvičení
+
+### Vytvořte novou postavu do hry - `Šermíř`, který je speciálním typem `Válečníka`. 
+
+* Tato postava má novou vlastnost `Brnění`, které dokáže pohlcovat poškození (při každém útoku dokáže pohltit x % - y % přicházejícího útoku). 
+* Brnění má ale životnost, tzn. po určitém počtu útoků se zničí.
+* Útočí stejně jako Válečník
+
+**Vytvořte třídu `Brnění`. Promyslete, jaké vlastnosti a schopnosti potřebujete.**
+
+**Vytvořte `Šermíře`, nastavte mu `Brnění`**
+
+**Upravte metodu `branSe()`, kde budete reagovat na přicházející útok**
+
