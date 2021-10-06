@@ -12,3 +12,5 @@
 
 **Upravte metodu `branSe()`, kde budete reagovat na přicházející útok**
 
+**Vyzkoušejte nového bojovníka v aréně (můžete si upravit u metody `utoc()` hlášení, aby se k němu připojila informace o proběhlé obraně protivníka**
+
