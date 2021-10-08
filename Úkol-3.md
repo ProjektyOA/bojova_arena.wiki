@@ -1,10 +1,19 @@
-# Úkol 3 - procvičení
+# Úkol 3 - procvičení dědičnost, polymorfismus
 
 ### Vytvořte novou postavu do hry - `Šermíř`, který je speciálním typem `Válečníka`. 
 
 * Tato postava má novou vlastnost `Brnění`, které dokáže pohlcovat poškození (při každém útoku dokáže pohltit x % až y % přicházejícího útoku). 
 * Brnění má ale životnost, tzn. po určitém počtu útoků se zničí.
 * Útočí stejně jako Válečník
+
+### Upravte výpis informací v GUI
+
+* Chceme, aby se o každém bojovníkovi zobrazovala informace o jeho postavě (`zdravi / maxZdravi`, co je zač, kolik má many, šípů, atd.)
+
+* Informace musí být samozřejmě k dané postavě, tzn. u Mága například nepotřebujeme zobrazovat zbytečné informace (např. kolik má šípů)
+
+* > Využijte vhodně polymorfismu a nahraďte příkaz `jLabel4.setText(bojovnik1.getJmeno() + bojovnik1.getAktZdravi() + "/" + bojovnik1.getMaxZdravi()); ` 
+
 
 **Vytvořte třídu `Brnění`. Promyslete, jaké vlastnosti a schopnosti potřebujete.**
 
@@ -13,4 +22,6 @@
 **Upravte metodu `branSe()`, kde budete reagovat na přicházející útok**
 
 **Vyzkoušejte nového bojovníka v aréně (můžete si upravit u metody `utoc()` hlášení, aby se k němu připojila informace o proběhlé obraně protivníka**
+
+**Upravte výpis v GUI**
 
