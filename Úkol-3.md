@@ -3,7 +3,8 @@
 ### Vytvořte novou postavu do hry - `Šermíř`, který je speciálním typem `Válečníka`. 
 
 * Tato postava má novou vlastnost `Brnění`, které dokáže pohlcovat poškození (při každém útoku dokáže pohltit x % až y % přicházejícího útoku). 
-* Brnění má ale životnost, tzn. po určitém počtu útoků se zničí.
+* > Brnění má životnost, tzn. po určitém počtu útoků se zničí.
+* > Promyslete další vlastnosti a schopnosti této třídy
 * Útočí stejně jako Válečník
 
 ### Upravte výpis informací v GUI
@@ -12,7 +13,7 @@
 
 * Informace musí být samozřejmě k dané postavě, tzn. u Mága například nepotřebujeme zobrazovat zbytečné informace (např. kolik má šípů)
 
-* > Využijte vhodně polymorfismu a nahraďte příkaz `jLabel4.setText(bojovnik1.getJmeno() + bojovnik1.getAktZdravi() + "/" + bojovnik1.getMaxZdravi()); ` 
+* > Využijte vhodně polymorfismu a nahraďte příkaz `jLabel4.setText(bojovnik1.getJmeno() + bojovnik1.getAktZdravi() + "/" + bojovnik1.getMaxZdravi()); `příkazem `jLabel4.setText(bojovnik1.vypisInfo());` 
 
 
 **Vytvořte třídu `Brnění`. Promyslete, jaké vlastnosti a schopnosti potřebujete.**
