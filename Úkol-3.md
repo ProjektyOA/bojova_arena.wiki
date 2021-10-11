@@ -16,7 +16,7 @@
 
 * Informace musí být samozřejmě k dané postavě, tzn. u Mága například nepotřebujeme zobrazovat zbytečné informace (např. kolik má šípů)
 
-* > Využijte vhodně polymorfismu a nahraďte _nepěkný_ příkaz `jLabel4.setText(bojovnik1.getJmeno() + bojovnik1.getAktZdravi() + "/" + bojovnik1.getMaxZdravi()); `příkazem `jLabel4.setText(bojovnik1);` 
+* > Využijte vhodně polymorfismu pro nahrazení _nepěkného_ příkazu `jLabel4.setText(bojovnik1.getJmeno() + bojovnik1.getAktZdravi() + "/" + bojovnik1.getMaxZdravi()); `příkazem `jLabel4.setText(bojovnik1);` 
 
 ## Co tedy udělat?
 
