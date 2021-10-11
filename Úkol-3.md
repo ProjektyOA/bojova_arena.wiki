@@ -11,9 +11,11 @@
 
 * Chceme, aby se o každém bojovníkovi zobrazovala informace o jeho postavě (`zdravi / maxZdravi`, co je zač, kolik má many, šípů, atd.)
 
+* > překryjte metodu `toString()`
+
 * Informace musí být samozřejmě k dané postavě, tzn. u Mága například nepotřebujeme zobrazovat zbytečné informace (např. kolik má šípů)
 
-* > Využijte vhodně polymorfismu a nahraďte příkaz `jLabel4.setText(bojovnik1.getJmeno() + bojovnik1.getAktZdravi() + "/" + bojovnik1.getMaxZdravi()); `příkazem `jLabel4.setText(bojovnik1.vypisInfo());` 
+* > Využijte vhodně polymorfismu a nahraďte příkaz `jLabel4.setText(bojovnik1.getJmeno() + bojovnik1.getAktZdravi() + "/" + bojovnik1.getMaxZdravi()); `příkazem `jLabel4.setText(bojovnik1);` 
 
 
 **Vytvořte třídu `Brnění`. Promyslete, jaké vlastnosti a schopnosti potřebujete.**
