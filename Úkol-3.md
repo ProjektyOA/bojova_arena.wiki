@@ -18,6 +18,7 @@
 
 * > Využijte vhodně polymorfismu a nahraďte _nepěkný_ příkaz `jLabel4.setText(bojovnik1.getJmeno() + bojovnik1.getAktZdravi() + "/" + bojovnik1.getMaxZdravi()); `příkazem `jLabel4.setText(bojovnik1);` 
 
+## Co tedy udělat?
 
 **Vytvořte třídu `Brnění`. Promyslete, jaké vlastnosti a schopnosti potřebujete.**
 
