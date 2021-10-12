@@ -5,7 +5,7 @@
 * Tato postava má novou vlastnost `Brnění`, které dokáže pohlcovat poškození (při každém útoku dokáže pohltit x % až y % přicházejícího útoku). 
 * > Brnění má životnost, tzn. po určitém počtu útoků se zničí.
 * > Promyslete další vlastnosti a schopnosti této třídy
-* > `int vratModifUtok(int skutUtok)` - vrátí hodnotu poškození po absorpci 
+* > základní metoda: `int vratModifUtok(int skutUtok)` - vrátí hodnotu poškození po absorpci 
 * Útočí stejně jako Válečník
 
 ### Upravte výpis informací v GUI
