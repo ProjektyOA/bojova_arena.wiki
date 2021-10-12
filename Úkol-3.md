@@ -20,7 +20,7 @@
 
 ## Co tedy udělat?
 
-**Vytvořte třídu `Brnění` (zařaďte ji do balíčku `vybaveni`. Promyslete, jaké vlastnosti a schopnosti potřebujete.**
+**Vytvořte třídu `Brnění` (zařaďte ji do balíčku `vybaveni`). Promyslete, jaké vlastnosti a schopnosti potřebujete.**
 
 **Vytvořte `Šermíře`, nastavte mu `Brnění`**
 
